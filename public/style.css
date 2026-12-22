@@ -1,0 +1,43 @@
+body{
+    background-color: #4b6b2a;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 20px;
+}
+
+h1{
+    color: white;
+}
+
+p{
+    color: white;
+}
+
+table{
+    border-collapse: collapse;
+    width: 70%;
+}
+
+table{
+    margin-bottom: 30px;
+}
+
+th, td{
+    padding: 10px;
+    text-align: left;
+    color: white;
+}
+
+.menu{
+    padding: 15px;
+    text-align: center;
+}
+
+.menu a{
+    text-decoration: none;
+    color: white;
+    margin: 20px;
+}
+
+.menu a:hover{
+    color: yellow;
+}
